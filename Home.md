@@ -11,7 +11,7 @@ This project extends Metamask capabilities to include support for Mina protocol.
 >
 > For example, a snap can add new APIs to MetaMask, add support for different
 > blockchain protocols, or modify existing functionality using internal APIs.
-> Snaps is a new way to create web3 end user experiences, by modifying MetaMask
+> Snaps is a new way to create web3 end-user experiences, by modifying MetaMask
 > in ways that were impossible before.
 
 Learn more about snaps from the
@@ -24,4 +24,4 @@ Learn more about snaps from the
 
 * [Architecture](#architecture)  
 * [Integration](#integration)
-* [API documentation](https://github.com/NodeFactoryIo/metamask-snap-polkadot/wiki/API-Documentation)
+* [API documentation](https://github.com/NodeFactoryIo/mina-snap/wiki/API-Documentation)
