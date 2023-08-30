@@ -6,6 +6,9 @@ Welcome to the MinaPortal Wiki page! This page is designed to provide all essent
 - [About MinaPortal](#about-MinaPortal)
 - [Architecture](#architecture)
 - [Getting Started](#getting-started)
+- [Sending zkApp Transactions](#sending-zkApp-transactions)
+- [Running MinaPortal on a local machine](#running-minaportal-on-a-local-machine)
+- [Contact](#contact)
 
 ## About MinaPortal
 MinaPortal enables users to interact with the Mina protocol using MetaMask Snaps - a powerful system that expands the capabilities of your MetaMask wallet via isolated, customizable programs known as "snaps". MinaPortal specifically focuses on facilitating interactions with the Mina protocol, providing users with a seamless experience.
@@ -52,7 +55,7 @@ You will able to find all MinaPortal methods [here](https://www.npmjs.com/packag
 ## Sending zkApp Transactions
 The MinaPortal supports zkApp transactions by using the "mina_sendTransaction" method. Sending transactions requires the compiled zkApp and source code.
 
-****Note****: As of 2023 August , this method is only available on the Berkeley network. This will be supported on the Mainnet after the Berkeley Hard Fork.
+****Note****: As of 2023 August, this method is only available on the Berkeley network. This will be supported on the Mainnet after the Berkeley Hard Fork.
 
 - To make zkApp transactions with your smart contract, you will need to have the built file of the smart contract. You can learn more about how to write a zkApp smart contract [here](https://docs.minaprotocol.com/zkapps).
 - Install [snarkyjs](https://www.npmjs.com/package/snarkyjs) on your zkApp and use it to make the transaction.
@@ -113,3 +116,8 @@ This will set up the snap, allowing you to explore its capabilities.
 ```javascript
 "files": ["./node_modules/@metamask/snap-types/global.d.ts"]
 ```
+
+## Contact
+For questions, assistance, or discussions related to Mina-snap, you can reach out through the following channels:
+- Email:  David.Sedgwick@minafoundation.com
+- GitHub Repository: https://github.com/sotatek-dev/mina-snap
