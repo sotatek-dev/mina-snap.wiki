@@ -22,10 +22,10 @@ The snap can also be used to sign transactions and submit them to the network.
 
 Use the mina-snap to interact with the Mina protocol with these steps:
 
-## Install MetaMask
+### Install MetaMask
 Before you begin, make sure you have MetaMask installed in your browser. If you haven't already installed it, you can download it from [metamask.io](https://metamask.io/).
 
-## Request the Snap
+### Request the Snap
 Your zkApp (Zero-Knowledge Application) will need to request the mina-snap with the Ethereum Provider. This process fetches the mina-snap:
 
 To request the mina-snap, use the following Ethereum JSON-RPC request:
@@ -36,7 +36,7 @@ ethereum.request({
   params: { "npm:mina-snap": { version: `^${snapVersion}` } }
 });
 
-## Invoke Snap's methods
+### Invoke Snap's methods
 Once installed we can invoke the snap methods by calling:
 ```javascript
 ethereum.request({ 
