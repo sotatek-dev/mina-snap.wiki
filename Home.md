@@ -1,17 +1,17 @@
-# mina-snap Wiki/FAQ
+# MinaPortal Wiki
 
-Welcome to the mina-snap Wiki/FAQ page! This page is designed to provide all essential information, answers to common questions, and resources for users and developers interested in utilizing the mina-snap project to interact with MetaMask.
+Welcome to the MinaPortal Wiki page! This page is designed to provide all essential information, answers to common questions, and resources for users and developers interested in utilizing the MinaPortal project to interact with MetaMask.
 
 ##### Table of Contents
-- [About mina-snap](#about-mina-snap)
+- [About MinaPortal](#about-MinaPortal)
 - [Architecture](#architecture)
 - [Getting Started](#getting-started)
 
-## About mina-snap
-Mina-snap enables users to interact with the Mina protocol using MetaMask Snaps - a powerful system that expands the capabilities of your MetaMask wallet via isolated, customizable programs known as "snaps". Mina-snap specifically focuses on facilitating interactions with the Mina protocol, providing users with a seamless experience.
+## About MinaPortal
+MinaPortal enables users to interact with the Mina protocol using MetaMask Snaps - a powerful system that expands the capabilities of your MetaMask wallet via isolated, customizable programs known as "snaps". MinaPortal specifically focuses on facilitating interactions with the Mina protocol, providing users with a seamless experience.
 
 ## Architecture
-The Metamask mina-snap is provided by the [mina-snap - npm](https://www.npmjs.com/package/mina-snap). The following diagram describes the workflow for using the mina-snap, more detail is provided in [Getting Started](https://docs.google.com/document/d/1BEWuLNLswe2wCC2d2MeVhOj4PEaPQ5thTkFw7GocNDY/edit#heading=h.cg7t7h9pdc0k).
+The Metamask MinaPortal is provided by the [MinaPortal - npm](https://www.npmjs.com/package/mina-snap). The following diagram describes the workflow for using the MinaPortal, more detail is provided in [Getting Started](https://docs.google.com/document/d/1BEWuLNLswe2wCC2d2MeVhOj4PEaPQ5thTkFw7GocNDY/edit#heading=h.cg7t7h9pdc0k).
 ![diagramgram](https://github.com/sotatek-dev/mina-snap/assets/91039977/8b001538-df8c-460e-86a5-300a623fe60c)
 Once the snap is installed, a new Mina account is automatically generated. The following account details can be obtained using the  [Metamask Snap API](https://www.npmjs.com/package/mina-snap):
 - Account Address
@@ -20,15 +20,15 @@ The snap can also be used to sign transactions and submit them to the network.
 
 ## Getting Started
 
-Use the mina-snap to interact with the Mina protocol with these steps:
+Use the MinaPortal to interact with the Mina protocol with these steps:
 
 ### Install MetaMask
 Before you begin, make sure you have MetaMask installed in your browser. If you haven't already installed it, you can download it from [metamask.io](https://metamask.io/).
 
 ### Request the Snap
-Your zkApp (Zero-Knowledge Application) will need to request the mina-snap with the Ethereum Provider. This process fetches the mina-snap:
+Your zkApp (Zero-Knowledge Application) will need to request the MinaPortal with the Ethereum Provider. This process fetches the MinaPortal:
 
-To request the mina-snap, use the following Ethereum JSON-RPC request:
+To request the MinaPortal, use the following Ethereum JSON-RPC request:
 
 ```javascript
 ethereum.request({
@@ -47,10 +47,10 @@ ethereum.request({
    }, 
 });
 ```
-You will able to find all mina-snap methods [here](https://www.npmjs.com/package/mina-snap)
+You will able to find all MinaPortal methods [here](https://www.npmjs.com/package/mina-snap)
 
 ## Sending zkApp Transactions
-The mina-snap supports zkApp transactions by using the "mina_sendTransaction" method. Sending transactions requires the compiled zkApp and source code.
+The MinaPortal supports zkApp transactions by using the "mina_sendTransaction" method. Sending transactions requires the compiled zkApp and source code.
 
 ****Note****: As of 2023 August , this method is only available on the Berkeley network. This will be supported on the Mainnet after the Berkeley Hard Fork.
 
@@ -97,9 +97,9 @@ import { Mina, isReady, PublicKey, fetchAccount, Field } from 'snarkyjs';
 })();
 ```
 
-## Running mina-snap on a local machine
-To run the mina-snap on your local machine:
-- Clone the [Mina-snap repository](https://github.com/sotatek-dev/mina-snap)  and run the snap using the following commands:
+## Running MinaPortal on a local machine
+To run the MinaPortal on your local machine:
+- Clone the [MinaPortal repository](https://github.com/sotatek-dev/mina-snap)  and run the snap using the following commands:
 ```
 git clone https://github.com/sotatek-dev/mina-snap.git  
 yarn install 
@@ -108,7 +108,7 @@ yarn start
 This will set up the snap, allowing you to explore its capabilities.
 
 ### Important Notes
-- Transpilation of TypeScript to JavaScript is handled using Babel. When using the CLI to build, ensure that the transpilationMode  is set to localOnly  (default) or localAndDeps.
+- Transpilation of TypeScript to JavaScript is handled using Babel. When using the CLI to build, ensure that the transpilationMode is set to localOnly  (default) or localAndDeps.
 - For the global wallet type to function as expected, ensure you add the following configuration to your tsconfig.json  file:
 ```javascript
 "files": ["./node_modules/@metamask/snap-types/global.d.ts"]
