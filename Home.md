@@ -2,12 +2,10 @@
 
 Welcome to the mina-snap Wiki/FAQ page! This page is designed to provide all essential information, answers to common questions, and resources for users and developers interested in utilizing the mina-snap project to interact with MetaMask.
 
-## Table of Contents
+##### Table of Contents
 - [About mina-snap](#about-mina-snap)
 - [Architecture](#architecture)
 - [Getting Started](#getting-started)
-- [FAQ](#faq)
-- [Contact](#contact)
 
 ## About mina-snap
 Mina-snap enables users to interact with the Mina protocol using MetaMask Snaps - a powerful system that expands the capabilities of your MetaMask wallet via isolated, customizable programs known as "snaps". Mina-snap specifically focuses on facilitating interactions with the Mina protocol, providing users with a seamless experience.
