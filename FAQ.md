@@ -1,4 +1,3 @@
-## FAQ
 Here are some frequently asked questions about Mina-snap and its usage:
 ### What are MetaMask Snaps?
 MetaMask Snaps is a system that enables the expansion of MetaMask capabilities through isolated programs called snaps.
