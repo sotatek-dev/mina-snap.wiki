@@ -30,6 +30,16 @@ ethereum.request({
 You can find all these mina-snap’s features in the ‘Methods’ section of the package [here](https://www.npmjs.com/package/mina-snap). (Take note that you can only send zkApp transactions on the Berkeley testnet at the moment) 
 ### What does the mina-snap not do?
 This mina-snap does not store your private keys on any servers. All your keys are derived and managed in the Metamask extension.
+
+### What is the Mina Mainnet?
+This is the live Mina blockchain. The mina-snap can connect to this network and send Mina tokens to other accounts. This network does not currently support zkApps.
+
+### What is the Mina Berkeley testnet ?
+This is the test Mina blockchain which supports zkApps. 
+
+### What is a zkApp?
+[zkApps](https://docs.minaprotocol.com/zkapps) (zero knowledge apps) are Mina Protocol smart contracts powered by zero knowledge proofs, specifically using zk-SNARKs. zkApps generate proofs on the client which are then verified on-chain. This allows for private computation and state that can be either private or public.
+
 ### How do I reach out for mina-snap support?
 - If you find a bug in our mina-snap, you can open an issue in our github [repository](https://github.com/sotatek-dev/mina-snap), we will try to resolve it.
 - Mina-snap community email support: [David.Sedgwick@minafoundation.com](mailto:David.Sedgwick@minafoundation.com) [Philip.Halsall@minafoundation.com](mailto:Philip.Halsall@minafoundation.com) 
