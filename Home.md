@@ -60,15 +60,14 @@ The MinaPortal supports zkApp transactions by using the "mina_sendTransaction" m
 ****Note****: As of 2023 August, this method is only available on the Berkeley network. This will be supported on the Mainnet after the Berkeley Hard Fork.
 
 - To make zkApp transactions with your smart contract, you will need to have the built file of the smart contract. You can learn more about how to write a zkApp smart contract [here](https://docs.minaprotocol.com/zkapps).
-- Install [snarkyjs](https://www.npmjs.com/package/snarkyjs) on your zkApp and use it to make the transaction.
+- Install [o1js](https://www.npmjs.com/package/o1js) on your zkApp and use it to make the transaction.
 - Then submit your transaction by calling the “mina_sendTransaction" method.
 
 ### Send Transaction Example
 ```javascript
-import { Mina, isReady, PublicKey, fetchAccount, Field } from 'snarkyjs';
+import { Mina, PublicKey, fetchAccount, Field } from 'o1js';
 
 (async() => {
-    await isReady;
     const { <Your smart contract class name> } = await import(<Path to your built smart contract>);
     const zkAppAddress = <Your deployed smart contract address>
     const graphqlEndpoint = <replace the graphql endpoint here>
