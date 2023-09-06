@@ -573,7 +573,7 @@ Send ZkApp transaction
 ### Send ZK Transaction Example
 
 ```javascript
-import { Mina, isReady, PublicKey, fetchAccount, Field } from 'snarkyjs';
+import { Mina, isReady, PublicKey, fetchAccount, Field } from 'o1js';
 
 (async() => {
     await isReady;
