@@ -101,7 +101,7 @@ import { Mina, PublicKey, fetchAccount, Field } from 'o1js';
 })();
 ```
 
-Click on the picture to watch a demo on how a user can send a transaction:
+Click on the picture below watch a demo video on how a user can send a transaction:
 
 [<img src="https://img.youtube.com/vi/emRnRA7jgW4/hqdefault.jpg" width="600" height="300"
 />](https://www.youtube.com/embed/emRnRA7jgW4)
