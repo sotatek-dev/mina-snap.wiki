@@ -3,8 +3,7 @@ Here are some frequently asked questions about MinaPortal and its usage:
 MetaMask Snaps is a system that enables the expansion of MetaMask capabilities through isolated programs called snaps.
 ### What is MinaPortal?
 MinaPortal is a project designed to allow users to interact with the Mina protocol using MetaMask Snaps.
-### Is MinaPortal stable for production use?
-Currently, MetaMask Snaps is in a pre-release state. Exercise caution and follow provided guidelines.
+
 ### How to install the snap?
 The zkApp will have a connect button that calls the 'wallet_requestSnaps' method. Once the user clicks the button,  an install prompt appears on Metamask. This is how the method gets triggered.
 ```javascript
