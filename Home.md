@@ -103,7 +103,7 @@ import { Mina, PublicKey, fetchAccount, Field } from 'o1js';
 
 Click on the picture below to watch a demo video on how a user can send a transaction.
 
-[<img src="https://img.youtube.com/vi/emRnRA7jgW4/hqdefault.jpg" width="600" height="300"
+[<img src="https://img.youtube.com/vi/emRnRA7jgW4/hqdefault.jpg" width="300" height="150"
 />](https://www.youtube.com/embed/emRnRA7jgW4)
 
 ## Running MinaPortal on a local machine

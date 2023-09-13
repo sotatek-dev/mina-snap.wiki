@@ -14,6 +14,7 @@ The zkApp will have a connect button that calls the 'wallet_requestSnaps' method
 })
 ```
 The user will need to accept all permissions that the snap requires and then the mina-snap will be available.
+
 ### How to use the mina-snap’s features?
 To use mina-snap’s features, call the 'wallet_invokeSnap' method with the following parameters. Replace the ‘snapMethodName’ with the methods [here](https://www.npmjs.com/package/mina-snap).
 ```javascript
@@ -26,7 +27,13 @@ ethereum.request({
 })
 ```
 ### What does the snap do?
-You can find all these mina-snap’s features in the ‘Methods’ section of the package [here](https://www.npmjs.com/package/mina-snap). (Take note that you can only send zkApp transactions on the Berkeley testnet at the moment) 
+You can find all these mina-snap’s features in the ‘Methods’ section of the package [here](https://www.npmjs.com/package/mina-snap). (Take note that you can only send zkApp transactions on the Berkeley testnet at the moment)
+
+Click on the picture below to watch a demo video showing how a user can switch networks and send tokens.
+
+[<img src="https://img.youtube.com/vi/Rs0beJZlRWQ/hqdefault.jpg" width="300" height="150"
+/>](https://www.youtube.com/embed/Rs0beJZlRWQ)
+
 ### What does the mina-snap not do?
 This mina-snap does not store your private keys on any servers. All your keys are derived and managed in the Metamask extension.
 
@@ -42,6 +49,10 @@ This is the test Mina blockchain which supports zkApps.
 ### How do I connect the MinaPortal to MetaMask
 Go to https://minaportal.sotatek.works/ in your chrome browser and click the "Connect To MetaMask" button. 
 
+Click on the picture below to watch a demo video showing how a user can connect the MinaPortal to MetaMask.
+
+[<img src="https://img.youtube.com/vi/24hQyT76kcY/hqdefault.jpg" width="300" height="150"
+/>](https://www.youtube.com/embed/24hQyT76kcY)
 
 ### How do I reach out for mina-snap support?
 - If you find a bug in our mina-snap, you can open an issue in our github [repository](https://github.com/sotatek-dev/mina-snap), we will try to resolve it.
