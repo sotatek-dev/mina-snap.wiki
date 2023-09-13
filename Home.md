@@ -101,6 +101,11 @@ import { Mina, PublicKey, fetchAccount, Field } from 'o1js';
 })();
 ```
 
+Click on the picture to watch a demo on how a user can send a transaction:
+
+[<img src="https://img.youtube.com/vi/emRnRA7jgW4/hqdefault.jpg" width="600" height="300"
+/>](https://www.youtube.com/embed/emRnRA7jgW4)
+
 ## Running MinaPortal on a local machine
 To run the MinaPortal on your local machine:
 - Clone the [MinaPortal repository](https://github.com/sotatek-dev/mina-snap)  and run the snap using the following commands:
