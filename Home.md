@@ -14,7 +14,7 @@ Welcome to the MinaPortal Wiki page! This page is designed to provide all essent
 MinaPortal enables users to interact with the Mina protocol using MetaMask Snaps - a powerful system that expands the capabilities of your MetaMask wallet via isolated, customizable programs known as "snaps". MinaPortal specifically focuses on facilitating interactions with the Mina protocol, providing users with a seamless experience.
 
 ## Architecture
-The Metamask MinaPortal is provided by the [MinaPortal - npm](https://www.npmjs.com/package/mina-snap). The following diagram describes the workflow for using the MinaPortal, more detail is provided in [Getting Started](https://docs.google.com/document/d/1BEWuLNLswe2wCC2d2MeVhOj4PEaPQ5thTkFw7GocNDY/edit#heading=h.cg7t7h9pdc0k).
+The Metamask MinaPortal is provided by the [MinaPortal - npm](https://www.npmjs.com/package/mina-snap). The following diagram describes the workflow for using the MinaPortal.
 
 ![snap-diagram](https://github.com/sotatek-dev/mina-snap/assets/91039977/4ac82a9a-0bb0-40e6-acdf-9ddf8633d1c2)
 
