@@ -16,9 +16,9 @@ MinaPortal enables users to interact with the Mina protocol using MetaMask Snaps
 ## Architecture
 The Metamask MinaPortal is provided by the [MinaPortal - npm](https://www.npmjs.com/package/mina-portal). The following diagram describes the workflow for using the MinaPortal.
 
-![mina-portal-snap-diagram](https://github.com/sotatek-dev/mina-snap/assets/91039977/4ac82a9a-0bb0-40e6-acdf-9ddf8633d1c2)
+![mina-portal-snap-diagram](https://github.com/sotatek-dev/mina-snap/assets/91039977/66e44642-de0d-4c31-9a1a-066148525b79)
 
-Once the snap is installed, a new Mina account is automatically generated. The following account details can be obtained using the  [Metamask Snap API](https://www.npmjs.com/package/mina-portal):
+Once the mina-portal snap is installed, a new Mina account is automatically generated. The following account details can be obtained using the  [Metamask Snap API](https://www.npmjs.com/package/mina-portal):
 - Account Address
 - Account Balance 
 The snap can also be used to sign transactions and submit them to the network.
