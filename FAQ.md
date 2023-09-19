@@ -9,24 +9,24 @@ The zkApp will have a connect button that calls the 'wallet_requestSnaps' method
 ```javascript
  ethereum.request({ 
    method: 'wallet_requestSnaps', 
-   params: { “npm:mina-snap: { version: `^${version}` } } 
+   params: { “npm:mina-portal": { version: `^${version}` } } 
 })
 ```
 The user will need to accept all permissions that the snap requires and then the MinaPortal will be available.
 
 ### How to use the MinaPortal’s features?
-To use MinaPortal’s features, call the 'wallet_invokeSnap' method with the following parameters. Replace the ‘snapMethodName’ with the methods [here](https://www.npmjs.com/package/mina-snap).
+To use MinaPortal’s features, call the 'wallet_invokeSnap' method with the following parameters. Replace the ‘snapMethodName’ with the methods [here](https://www.npmjs.com/package/mina-portal).
 ```javascript
 ethereum.request({ 
    method: 'wallet_invokeSnap', 
    params: { 
-      snapId: “npm:mina-snap”, 
+      snapId: “npm:mina-portal”, 
       request: { method: `${snapMethodName}`, }, 
    }, 
 })
 ```
 ### What does the snap do?
-You can find all these MinaPortal’s features in the ‘Methods’ section of the package [here](https://www.npmjs.com/package/mina-snap). (Take note that you can only send zkApp transactions on the Berkeley testnet at the moment)
+You can find all these MinaPortal’s features in the ‘Methods’ section of the package [here](https://www.npmjs.com/package/mina-portal). (Take note that you can only send zkApp transactions on the Berkeley testnet at the moment)
 
 Click on the picture below to watch a demo video showing how a user can switch networks and send tokens.
 
