@@ -18,7 +18,7 @@ The Metamask MinaPortal is provided by the [MinaPortal - npm](https://www.npmjs.
 
 ![mina-portal-snap-diagram](https://github.com/sotatek-dev/mina-snap/assets/91039977/66e44642-de0d-4c31-9a1a-066148525b79)
 
-Once the mina-portal snap is installed, a new Mina account is automatically generated. The following account details can be obtained using the  [Metamask Snap API](https://www.npmjs.com/package/mina-portal):
+Once the Mina Portal snap is installed, a new Mina account is automatically generated. The following account details can be obtained using the  [Metamask Snap API](https://www.npmjs.com/package/mina-portal):
 - Account Address
 - Account Balance 
 The snap can also be used to sign transactions and submit them to the network.
