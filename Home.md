@@ -14,11 +14,11 @@ Welcome to the MinaPortal Wiki page! This page is designed to provide all essent
 MinaPortal enables users to interact with the Mina protocol using MetaMask Snaps - a powerful system that expands the capabilities of your MetaMask wallet via isolated, customizable programs known as "snaps". MinaPortal specifically focuses on facilitating interactions with the Mina protocol, providing users with a seamless experience.
 
 ## Architecture
-The Metamask MinaPortal is provided by the [MinaPortal - npm](https://www.npmjs.com/package/mina-snap). The following diagram describes the workflow for using the MinaPortal.
+The Metamask MinaPortal is provided by the [MinaPortal - npm](https://www.npmjs.com/package/mina-portal). The following diagram describes the workflow for using the MinaPortal.
 
 ![snap-diagram](https://github.com/sotatek-dev/mina-snap/assets/91039977/4ac82a9a-0bb0-40e6-acdf-9ddf8633d1c2)
 
-Once the snap is installed, a new Mina account is automatically generated. The following account details can be obtained using the  [Metamask Snap API](https://www.npmjs.com/package/mina-snap):
+Once the snap is installed, a new Mina account is automatically generated. The following account details can be obtained using the  [Metamask Snap API](https://www.npmjs.com/package/mina-portal):
 - Account Address
 - Account Balance 
 The snap can also be used to sign transactions and submit them to the network.
@@ -38,7 +38,7 @@ To request the MinaPortal, use the following Ethereum JSON-RPC request:
 ```javascript
 ethereum.request({
   method: 'wallet_requestSnaps',
-  params: { "npm:mina-snap": { version: `^${snapVersion}` } }
+  params: { "npm:mina-portal": { version: `^${snapVersion}` } }
 });
 
 ### Invoke Snap's methods
@@ -47,12 +47,12 @@ Once installed we can invoke the snap methods by calling:
 ethereum.request({ 
    method: 'wallet_invokeSnap', 
    params: { 
-      snapId: “npm:mina-snap”, 
+      snapId: “npm:mina-portal”, 
       request: { method: `${methodName}`, }, 
    }, 
 });
 ```
-You will able to find all MinaPortal methods [here](https://www.npmjs.com/package/mina-snap)
+You will able to find all MinaPortal methods [here](https://www.npmjs.com/package/mina-portal)
 
 ## Sending zkApp Transactions
 The MinaPortal supports zkApp transactions by using the "mina_sendTransaction" method. Sending transactions requires the compiled zkApp and source code.
@@ -124,6 +124,6 @@ This will set up the snap, allowing you to explore its capabilities.
 ```
 
 ## Contact
-For questions, assistance, or discussions related to Mina-snap, you can reach out through the following channels:
+For questions, assistance, or discussions related to Mina Portal, you can reach out through the following channels:
 - Email:  David.Sedgwick@minafoundation.com
 - GitHub Repository: https://github.com/sotatek-dev/mina-snap
