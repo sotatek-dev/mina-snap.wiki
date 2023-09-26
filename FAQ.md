@@ -2,7 +2,10 @@ Here are some frequently asked questions about MinaPortal and its usage:
 ### What are MetaMask Snaps?
 MetaMask Snaps is a system that enables the expansion of MetaMask capabilities through isolated programs called snaps.
 ### What is MinaPortal?
-MinaPortal is a project designed to allow users to interact with the Mina protocol using MetaMask Snaps.
+MinaPortal is a demo project designed to allow users to interact with the Mina protocol using the `mina-portal snap` implementation of MetaMask Snaps.  
+
+### What is the mina-portal snap
+The `mina-portal snap` is a snap which allows [MetaMask](https://metamask.io/) users to interact with the Mina Protocol.
 
 ### How to install the snap?
 The zkApp will have a connect button that calls the 'wallet_requestSnaps' method. Once the user clicks the button,  an install prompt appears on Metamask. This is how the method gets triggered.
@@ -25,16 +28,16 @@ ethereum.request({
    }, 
 })
 ```
-### What does the snap do?
-You can find all these MinaPortal’s features in the ‘Methods’ section of the package [here](https://www.npmjs.com/package/mina-portal). (Take note that you can only send zkApp transactions on the Berkeley testnet at the moment)
+### What does the mina-portal snap do?
+You can find all these `mina-portal snap` features in the ‘Methods’ section of the package [here](https://www.npmjs.com/package/mina-portal). (Take note that you can only send zkApp transactions on the Berkeley testnet at the moment)
 
 Click on the picture below to watch a demo video showing how a user can switch networks and send tokens.
 
 [<img src="https://img.youtube.com/vi/Rs0beJZlRWQ/hqdefault.jpg" width="300" height="150"
 />](https://www.youtube.com/embed/Rs0beJZlRWQ)
 
-### What does the MinaPortal not do?
-This MinaPortal does not store your private keys on any servers. All your keys are derived and managed in the Metamask extension.
+### What does the mina-portal snap not do?
+This `mina-portal snap` does not store your private keys on any servers. All your keys are derived and managed in the Metamask extension.
 
 ### What is the Mina Mainnet?
 This is the live Mina blockchain. The MinaPortal can connect to this network and send Mina tokens to other accounts. This network does not currently support zkApps.
@@ -53,7 +56,7 @@ Click on the picture below to watch a demo video showing how a user can connect 
 [<img src="https://img.youtube.com/vi/24hQyT76kcY/hqdefault.jpg" width="300" height="150"
 />](https://www.youtube.com/embed/24hQyT76kcY)
 
-### How do I reach out for MinaPortal support?
+### How do I reach out for mina-portal snap support?
 - If you find a bug in our MinaPortal, you can open an issue in our github [repository](https://github.com/sotatek-dev/mina-snap), we will try to resolve it.
 - MinaPortal community email support: [devrel@minafoundation.com](mailto:devrel@minafoundation.com) 
 - MinaPortal Community Discord: https://discord.com/channels/484437221055922177/1145999516558958592

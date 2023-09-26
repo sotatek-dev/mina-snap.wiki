@@ -1,6 +1,6 @@
 # MinaPortal Wiki
 
-Welcome to the `MinaPortal` Wiki page! This page is designed to provide all essential information, answers to common questions, and resources for users and developers interested in utilizing the `mina-snap` to interact with MetaMask. 
+Welcome to the `MinaPortal` Wiki page! This page is designed to provide all essential information, answers to common questions, and resources for users and developers interested in utilizing the `mina-portal snap` to interact with MetaMask. 
 
 ##### Table of Contents
 - [About MinaPortal](#about-MinaPortal)
@@ -11,12 +11,12 @@ Welcome to the `MinaPortal` Wiki page! This page is designed to provide all esse
 - [Contact](#contact)
 
 ## About MinaPortal
-The MinaPortal is an open beta wallet, built to use the `mina-snap`. The `mina-snap` allows MetaMask users to interact with the [Mina protocol](https://docs.minaprotocol.com/) using [MetaMask Snaps](https://metamask.io/snaps/) - a powerful system that expands the capabilities of your MetaMask wallet via isolated, secure and customizable programs known as "snaps".  MinaPortal focuses on facilitating interactions with the Mina protocol, providing users with the abilility to send and receive `mina` payments, manage `Mina` accounts, and send transactions to [zkApps](https://docs.minaprotocol.com/zkapps). The `MinaPortal` also demonstrates how to use the `mina-snap` in your [zkApp](https://docs.minaprotocol.com/zkapps). 
+The MinaPortal is an open beta wallet, built to use the `mina-portal snap`. The `mina-portal snap` allows MetaMask users to interact with the [Mina protocol](https://docs.minaprotocol.com/) using [MetaMask Snaps](https://metamask.io/snaps/) - a powerful system that expands the capabilities of your MetaMask wallet via isolated, secure and customizable programs known as "snaps".  MinaPortal focuses on facilitating interactions with the Mina protocol, providing users with the abilility to send and receive `mina` payments, manage `Mina` accounts, and send transactions to [zkApps](https://docs.minaprotocol.com/zkapps). The `MinaPortal` also demonstrates how to use the `mina-portal snap` in your [zkApp](https://docs.minaprotocol.com/zkapps). 
 
  
 
 ## Architecture
-To use the `MinaPortal` ensure you have MetaMask installed in your browser and then visit https://minaportal.sotatek.works/. The MetaMask `mina-snap` is provided by [npm](https://www.npmjs.com/package/mina-portal). The following diagram describes the workflow for using the `MinaPortal` and the `mina-snap`. 
+To use the `MinaPortal` ensure you have MetaMask installed in your browser and then visit https://minaportal.sotatek.works/. The MetaMask `mina-portal snap` is provided by [npm](https://www.npmjs.com/package/mina-portal). The following diagram describes the workflow for using the `MinaPortal` and the `mina-portal snap`. 
 
 ![mina-portal-snap-diagram](https://github.com/sotatek-dev/mina-snap/assets/91039977/66e44642-de0d-4c31-9a1a-066148525b79)
 
@@ -32,7 +32,7 @@ Once the `MinaPortal` is connected to MetaMask, a new Mina account is automatica
 - Account Address
 - Account Balance
 
-The `MinaPortal` uses the `mina-snap` to interact with MetaMask to sign transactions and submit them to the network.
+The `MinaPortal` uses the `mina-portal snap` to interact with MetaMask to sign transactions and submit them to the network.
 
 ## Getting Started
 
@@ -42,9 +42,9 @@ The `MinaPortal` shows how you interact with [Mina protocol](https://docs.minapr
 Before you begin, make sure you have MetaMask installed in your browser. If you haven't already installed it, you can download it from [metamask.io](https://metamask.io/).
 
 ### Request the Snap
-Your zkApp (Zero-Knowledge Application) will need to request the `mina-snap` from [npm](https://www.npmjs.com/package/mina-portal) with the Ethereum Provider. This process fetches the `mina-snap`:
+Your zkApp (Zero-Knowledge Application) will need to request the `mina-portal snap` from [npm](https://www.npmjs.com/package/mina-portal) with the Ethereum Provider. This process fetches the `mina-portal snap`:
 
-To request the `mina-snap`, use the following Ethereum JSON-RPC request:
+To request the `mina-portal snap`, use the following Ethereum JSON-RPC request:
 
 ```javascript
 ethereum.request({
@@ -63,7 +63,7 @@ ethereum.request({
    }, 
 });
 ```
-You will able to find all `mina-snap` methods [here](https://www.npmjs.com/package/mina-portal)
+You will able to find all `mina-portal snap` methods [here](https://www.npmjs.com/package/mina-portal)
 
 ## Sending zkApp Transactions
 The `MinaPortal` supports zkApp transactions by using the "mina_sendTransaction" method. Sending transactions requires the compiled zkApp and source code.
@@ -119,13 +119,13 @@ Click on the picture below to watch a demo video on how a user can send a transa
 
 ## Running MinaPortal on a local machine
 To run the MinaPortal on your local machine:
-- Clone the [MinaPortal repository](https://github.com/sotatek-dev/mina-snap)  and run the `mina-snap` using the following commands:
+- Clone the [MinaPortal repository](https://github.com/sotatek-dev/mina-snap)  and run the `mina-portal snap` using the following commands:
 ```
 git clone https://github.com/sotatek-dev/mina-snap.git  
 yarn install 
 yarn start
 ```
-This will set up the `mina-snap`, allowing you to explore its capabilities.
+This will set up the `mina-portal snap`, allowing you to explore its capabilities.
 
 ### Important Notes
 - Transpilation of TypeScript to JavaScript is handled using Babel. When using the CLI to build, ensure that the transpilationMode is set to localOnly  (default) or localAndDeps.
