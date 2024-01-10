@@ -392,9 +392,7 @@ const result = await ethereum.request({
     snapId: "npm:mina-portal",
     request: {
       method: "mina_verifyMessage",
-      params: {
-        signedData,
-      },
+      params: signedData,
     },
   },
 });
