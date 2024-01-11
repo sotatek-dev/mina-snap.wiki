@@ -218,6 +218,20 @@ const result = await ethereum.request({
 
 Get current account information
 
+To get the token account, you need to pass a `tokenId: string` as a parameter:
+```ts
+const result = await ethereum.request({
+  method: "wallet_invokeSnap",
+  params: {
+    snapId: "npm:mina-portal",
+    request: {
+      method: "mina_accountInfo",
+      params: { tokenId }
+    },
+  },
+});
+```
+
 ```ts
 type Account = {
   name: string;
